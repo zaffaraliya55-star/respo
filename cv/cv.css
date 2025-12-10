@@ -1,0 +1,156 @@
+*{
+    font-size: 0px; 
+    
+  
+    
+    
+    
+}
+
+
+
+.cv{
+    width: 192px;
+    height: 60px;
+    background-color: blue;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    
+text-transform: capitalize;
+
+
+}
+.me{
+    width: 192px;
+    height: 480px;
+    background-color: black;
+    font-size: 20px;
+    color: white;
+    text-transform: capitalize;
+    font-style: italic;
+    display: inline-block;
+    position: absolute;
+    top: 241x;
+    box-shadow: 10px 10px 10px 10px black;
+}
+p.interested{
+  
+
+
+    font-size: 20px;
+    color: white;
+    text-transform: capitalize;
+}
+.description{
+    font-size: 010px;
+    color: white;
+    text-transform: capitalize;
+
+
+   
+    
+}
+.img{
+   background-color: white;
+}
+.pro{
+    width: 360px;
+    height: 740px;
+    background-color: grey;
+   box-shadow: 10px 10px 10px 10px black;
+    position: absolute;
+    left: 200px;
+    top: 7px;
+}
+.experience{
+    width: 100px;
+    height: 40px;
+    background-color: black;
+    font-size: 15px;
+    color: white;
+    font-style: italic;
+    text-transform: capitalize; 
+
+    
+
+  box-shadow:4px 4px 4px 4px black ;
+    
+  
+
+   
+    
+    
+    
+
+  
+}
+
+  
+
+
+
+h1.description{
+    font-size: 10px;
+    color: white;
+    text-transform: capitalize;
+text-align: start;
+   
+
+    border-right: 2px solid white;
+   
+    
+}
+ .max{
+  
+    font-size: 15px;
+    color: white;
+position: absolute;
+    text-transform: capitalize;
+    text-align: justify; 
+
+ }
+ 
+.education{
+    
+    background-color: black;
+    font-size: 15px;
+    color: white;
+    font-style: italic;
+    text-transform: capitalize; 
+    width: 100px;
+    height: 50px;
+        margin-top: 140px;
+ 
+        
+
+
+  box-shadow:4px 4px 4px 4px black ;
+}  
+.skill{
+    width: 100px;
+    height: 50px;
+    margin-top:110px ;
+    background-color: black;
+    font-size: 15px;
+    color: white;
+    font-style: italic;
+    text-transform: capitalize; 
+      box-shadow:4px 4px 4px 4px black ;
+
+      
+
+}
+ .sig{
+    position: absolute;
+    left: 200px;
+    top: 600px;
+ } 
+ .description1{
+    font-size: 20px;
+    color: azure;
+    font-style: italic;
+    position: absolute;
+    left: 100px;
+    top: 630px;
+ }
